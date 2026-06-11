@@ -11,6 +11,12 @@
 3. 运行安装包时，**务必勾选最下面的 `Add python.exe to PATH`**（新手最容易漏掉的一步！）
 4. 一路点 Install Now 完成
 
+> 📢 如果你下载到的是新版「Python 安装管理器（Python Install Manager）」——
+> 安装过程是终端里一连串 `[y/N]` 问答——那么**所有问题都回答 y** 即可，
+> 它会自动配好 PATH 并装上最新版 Python。装完注意两件事：
+> 1. **关掉当前终端、新开一个**，命令才会生效
+> 2. 它有个更短的命令 `py`，和 `python` 等价，哪个顺手用哪个
+
 ### Mac
 
 Mac 自带的 Python 版本较旧，建议安装新版：
@@ -27,7 +33,8 @@ python --version
 ```
 
 如果显示类似 `Python 3.12.4` 的版本号，恭喜，安装成功！
-（Mac 上如果不行，试试 `python3 --version`，之后所有命令里的 `python` 都换成 `python3`。）
+- Windows 上如果不行，试试 `py --version`
+- Mac 上如果不行，试试 `python3 --version`，之后所有命令里的 `python` 都换成 `python3`
 
 ## 第 2 步：安装代码编辑器 VS Code
 
@@ -62,7 +69,9 @@ python hello.py
 ## 常见问题
 
 **Q：输入 python 提示"不是内部或外部命令"？**
-A：安装时没勾选 Add to PATH。最简单的解决办法：卸载 Python 重新安装，这次记得勾选。
+A：先**关掉终端重新开一个**再试——刚改过 PATH 的终端不会自动刷新。
+还不行就试 `py --version`。两个都不行，多半是安装时没勾选 Add to PATH，
+卸载 Python 重新安装，这次记得勾选。
 
 **Q：实在装不上，能先学吗？**
 A：可以临时用在线环境练习，打开 https://www.programiz.com/python-programming/online-compiler/
